@@ -1,4 +1,7 @@
 # FUTURE_DS_01
+## Dashboard Preview
+
+![Dashboard Screenshot](Dashboard.png)
 This Repository is the submission for the task 1 for my Data Science internship at Future Interns
 
 
